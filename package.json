@@ -1,0 +1,16 @@
+{
+  "name": "alcovia-assistant-tool-layer",
+  "version": "1.0.0",
+  "description": "Backend HTTP tool layer for the Alcovia AI Assistant with centralized authorization and data validation.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
